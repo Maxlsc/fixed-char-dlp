@@ -1,0 +1,7 @@
+build/
+.lake/
+.DS_Store
+._*
+*.olean
+*.ilean
+*.trace
